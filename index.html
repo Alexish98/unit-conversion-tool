@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>Unit conversion</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1 id="main-title">Unit conversion tool</h1>
+      <div id="buttonsArea">
+        <button type="button" id="tempBtn">Temperature</button>
+        <button type="button" id="weightBtn">Weight</button>
+        <button type="button" id="distanceBtn">Distance</button>
+        <button type="button" id="speedBtn">Speed</button>
+      </div>
+
+    </header>
+
+    <main>
+
+      <div id="temperature-card" class="card-area hidden">
+       <h1 class="card-title">Farenheit to Celsius</h1>
+        <div class="input-area">
+          <label class="card-label"> Fº
+          <input type="number" class="card-input" id="farenheit-input">
+          </label>
+          <label class="card-label">Cº
+          <input type="number" class="card-input" id="celsius-input">
+          </label>
+        </div>
+        <button type="button" id="temp-convert-button" class="convertBtn">Convert!</button>
+      </div>
+      
+      <div id="weight-card" class="card-area hidden">
+       <h1 class="card-title">Pounds to Kilos</h1>
+        <div class="input-area">
+        <label class="card-label"> Lbs
+        <input type="number" class="card-input" id="pounds-input">
+        </label>
+        <label class="card-label">Kg
+        <input type="number" class="card-input" id="kilos-input">
+        </label>
+        </div>
+      <button type="button" id="weight-convert-button" class="convertBtn">Convert!</button>
+      </div>
+
+      <div id="distance-card" class="card-area hidden">
+       <h1 class="card-title">Miles to Kilometers</h1>
+        <div class="input-area">
+        <label class="card-label"> Mi
+        <input type="number" class="card-input" id="miles-input">
+        </label>
+        <label class="card-label">Km
+        <input type="number" class="card-input" id="kilometers-input">
+        </label>
+        </div>
+      <button type="button" id="distance-convert-button" class="convertBtn">Convert!</button>
+      </div>
+
+      <div id="speed-card" class="card-area hidden">
+       <h1 class="card-title">Miles per hour to Kilometers per hour</h1>
+        <div class="input-area">
+        <label class="card-label"> Mi/h
+        <input type="number" class="card-input" id="miles-per-hour-input">
+        </label>
+        <label class="card-label">Km/h
+        <input type="number" class="card-input" id="kilometers-per-hour-input">
+        </label>
+        </div>
+      <button type="button" id="speed-convert-button" class="convertBtn">Convert!</button>
+      </div>
+    </main>
+    <footer>
+     <p>By Alex Castaño. All rights reserved.</p> 
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
